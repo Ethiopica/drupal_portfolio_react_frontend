@@ -1,0 +1,194 @@
+@import url("https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap");
+
+/* Body styling */
+body {
+  background: linear-gradient(135deg, #f5f7fa 0%, #8be7ba 100%);
+  color: #85d3c1;
+  margin: 0;
+  font-family: "Nunito", sans-serif;
+}
+
+/* Card container */
+.page-card {
+  max-width: 900px;
+  height: 1000px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: white;
+
+  line-height: 1.6;
+  margin-top: 100px;
+  font-optical-sizing: auto;
+}
+
+/* Page title */
+.page-card h1 {
+  font-size: 2.2rem;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+  color: #222;
+  text-align: center;
+}
+
+/* Image container */
+.page-image {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.page-image img {
+  width: 250px;
+  height: 400px;
+  object-fit: cover;
+  background-color: #ffffff;
+}
+
+/* Page body content */
+.page-body {
+  font-size: 1rem;
+  color: #333;
+}
+
+.page-body p {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  text-align: justify;
+  line-height: 2;
+}
+
+.page-body h2,
+.page-body h3 {
+  margin-top: 1.5rem;
+  margin-bottom: 1rem;
+  text-align: justify;
+  color: #111;
+}
+
+/* Decorative first letter */
+.page-body p::first-letter {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #7aaea7;
+  float: left;
+  line-height: 1;
+  margin-right: 0.25rem;
+  font-family: "Georgia", serif;
+}
+
+/* About page container */
+.about-page-container {
+  position: relative;
+}
+.page-header {
+  font-size: 2.5rem;
+  text-align: center;
+  margin-top: 2rem;
+  color: #222;
+}
+
+.intro-paragraph {
+  text-align: center;
+  font-size: 1.5rem;
+  margin: 1rem auto 2rem auto;
+  color: green;
+  max-width: 700px;
+  font-family: "Nunito", sans-serif;
+
+  margin-top: 70px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+/* Large screens (desktops) */
+@media (min-width: 1200px) {
+  .page-card {
+    max-width: 1100px;
+    padding: 3rem;
+  }
+
+  .page-card h1 {
+    font-size: 2.5rem;
+  }
+
+  .page-body p {
+    font-size: 1.6rem;
+  }
+
+  .page-image img {
+    width: 300px;
+    height: 450px;
+  }
+}
+
+/* Medium screens (tablets) */
+@media (max-width: 768px) {
+  .page-card {
+    padding: 1.5rem;
+    margin: 1rem;
+  }
+
+  .page-card h1 {
+    font-size: 1.8rem;
+  }
+
+  .page-body p {
+    font-size: 1.3rem;
+    line-height: 1.8;
+  }
+
+  .page-image img {
+    width: 220px;
+    height: 350px;
+  }
+}
+
+/* Small screens (phones) */
+@media (max-width: 600px) {
+  .page-card {
+    padding: 20px;
+    margin: 20px;
+  }
+
+  .page-card h1 {
+    font-size: 2rem;
+  }
+
+  .page-body p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+  }
+
+  .page-image img {
+    width: 180px;
+    height: 280px;
+  }
+}
+
+/* Extra small screens (very small phones) */
+@media (max-width: 400px) {
+  .page-card {
+    padding: 15px;
+    margin: 10px;
+    height: auto;
+  }
+
+  .page-card h1 {
+    font-size: 1.5rem;
+  }
+
+  .page-body p {
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+
+  .page-image img {
+    width: 150px;
+    height: 250px;
+  }
+
+  .intro-paragraph {
+    font-size: 1.2rem;
+    letter-spacing: 1px;
+    margin-top: 50px;
+  }
+}
